@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1f1f1f&height=200&section=header&text=Bolaji%20Jimoh%20Adigun&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Go%20%2F%20Python%20%C2%B7%20LLM%20apps&descAlignY=58&descColor=bdbdbd&animation=fadeIn" width="100%" alt="Bolaji Jimoh Adigun, AI Engineer" />
+<img src="assets/header.svg" width="100%" alt="Bolaji Jimoh Adigun, AI Engineer" />
 
 <a href="https://bolajijs.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=8B8B8B&center=true&vCenter=true&width=720&lines=Building+E-Cinema%3A+one+premiere%2C+the+whole+world%2C+your+language;LLM+features+with+guardrails%2C+fallbacks+and+tests;Go+and+Python+backends+that+hold+up+beyond+the+demo;1st+place%2C+NASA+Space+Apps+2026+Lagos" alt="What I build" />
+  <img src="assets/typing.svg" alt="What I build" />
 </a>
 
 <br/><br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-bolajijs.dev-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://bolajijs.dev)
-[![E-Cinema](https://img.shields.io/badge/E--Cinema-e--cinema.net-000000?style=for-the-badge)](https://e-cinema.net)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-bolajijimoh-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bolajijimoh)
-[![X](https://img.shields.io/badge/X-@bolajijimoh83-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/bolajijimoh83)
+[![Portfolio](assets/badges/portfolio.svg)](https://bolajijs.dev)
+[![E-Cinema](assets/badges/e.svg)](https://e-cinema.net)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/bolajijimoh)
+[![X](assets/badges/x.svg)](https://x.com/bolajijimoh83)
 
 </div>
 
@@ -118,64 +118,64 @@ DocForum, SoroBeacon, mergepay, KeyLease, ProtocolCanary, BettaPay, Kitewell, As
 
 **Languages**
 
-![Go](https://img.shields.io/badge/Go-000000?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-000000?style=for-the-badge&logo=kotlin&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-000000?style=for-the-badge&logo=dart&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-000000?style=for-the-badge&logo=gnubash&logoColor=white)
+![Go](assets/badges/go.svg)
+![Python](assets/badges/python.svg)
+![TypeScript](assets/badges/typescript.svg)
+![JavaScript](assets/badges/javascript.svg)
+![Kotlin](assets/badges/kotlin.svg)
+![Dart](assets/badges/dart.svg)
+![SQL](assets/badges/sql.svg)
+![Bash](assets/badges/bash.svg)
 
 **AI**
 
-![Claude](https://img.shields.io/badge/Claude_API-000000?style=for-the-badge&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-000000?style=for-the-badge&logo=googlegemini&logoColor=white)
-![ElevenLabs](https://img.shields.io/badge/ElevenLabs-000000?style=for-the-badge&logo=elevenlabs&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-000000?style=for-the-badge&logo=openai&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-000000?style=for-the-badge&logo=postgresql&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-000000?style=for-the-badge&logo=pandas&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-000000?style=for-the-badge&logo=scipy&logoColor=white)
+![Claude](assets/badges/claude-api.svg)
+![Gemini](assets/badges/gemini-api.svg)
+![ElevenLabs](assets/badges/elevenlabs.svg)
+![Whisper](assets/badges/whisper.svg)
+![pgvector](assets/badges/pgvector.svg)
+![pandas](assets/badges/pandas.svg)
+![SciPy](assets/badges/scipy.svg)
 
 **Backend and data**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Django](https://img.shields.io/badge/Django-000000?style=for-the-badge&logo=django&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-000000?style=for-the-badge&logo=socketdotio&logoColor=white)
+![FastAPI](assets/badges/fastapi.svg)
+![Flask](assets/badges/flask.svg)
+![Django](assets/badges/django.svg)
+![Fastify](assets/badges/fastify.svg)
+![Node.js](assets/badges/node-js.svg)
+![PostgreSQL](assets/badges/postgresql.svg)
+![Redis](assets/badges/redis.svg)
+![WebSockets](assets/badges/websockets.svg)
 
 **Web and mobile**
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-000000?style=for-the-badge&logo=react&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000000?style=for-the-badge&logo=expo&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-000000?style=for-the-badge&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-000000?style=for-the-badge&logo=android&logoColor=white)
+![Next.js](assets/badges/next-js.svg)
+![React](assets/badges/react.svg)
+![Vite](assets/badges/vite.svg)
+![React Native](assets/badges/react-native.svg)
+![Expo](assets/badges/expo.svg)
+![Flutter](assets/badges/flutter.svg)
+![Android](assets/badges/android.svg)
 
 **Payments**
 
-![PayPal](https://img.shields.io/badge/PayPal-000000?style=for-the-badge&logo=paypal&logoColor=white)
-![Paystack](https://img.shields.io/badge/Paystack-000000?style=for-the-badge)
-![Flutterwave](https://img.shields.io/badge/Flutterwave-000000?style=for-the-badge)
-![Monnify](https://img.shields.io/badge/Monnify-000000?style=for-the-badge)
+![PayPal](assets/badges/paypal.svg)
+![Paystack](assets/badges/paystack.svg)
+![Flutterwave](assets/badges/flutterwave.svg)
+![Monnify](assets/badges/monnify.svg)
 
 **Shipping and testing**
 
-![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-000000?style=for-the-badge&logo=railway&logoColor=white)
-![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-000000?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-000000?style=for-the-badge&logo=sentry&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-000000?style=for-the-badge&logo=pytest&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-000000?style=for-the-badge&logo=vitest&logoColor=white)
+![Docker](assets/badges/docker.svg)
+![GitHub Actions](assets/badges/github-actions.svg)
+![Railway](assets/badges/railway.svg)
+![Render](assets/badges/render.svg)
+![Vercel](assets/badges/vercel.svg)
+![Cloudflare](assets/badges/cloudflare.svg)
+![Sentry](assets/badges/sentry.svg)
+![pytest](assets/badges/pytest.svg)
+![Vitest](assets/badges/vitest.svg)
 
 ---
 
@@ -215,4 +215,4 @@ DocForum, SoroBeacon, mergepay, KeyLease, ProtocolCanary, BettaPay, Kitewell, As
 
 The contact form on [bolajijs.dev](https://bolajijs.dev/#contact) · [LinkedIn](https://www.linkedin.com/in/bolajijimoh) · [X](https://x.com/bolajijimoh83)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1f1f,100:000000&height=100&section=footer" width="100%" alt="" />
+<img src="assets/footer.svg" width="100%" alt="" />
